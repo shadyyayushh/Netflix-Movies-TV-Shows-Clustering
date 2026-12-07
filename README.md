@@ -411,7 +411,7 @@ Netflix-Movies-TV-Shows-Clustering/
 │   └── netflix_titles.csv
 │
 ├── Notebook/
-│   └── Netflix_Movies_TV_Shows_Clustering(1).ipynb
+│   └── Netflix_Movies_TV_Shows_Clustering.ipynb
 │
 ├── Visualizations/
 │   ├── 03_movies_tv_shows_distribution.png
