@@ -35,6 +35,14 @@ An end-to-end Machine Learning project that analyses Netflix Movies and TV Shows
 
 ---
 
+## 🚀 Live Project
+
+**Live Dashboard:** [Open Netflix Movies & TV Shows Clustering Dashboard](https://netflix-clustering-dashboard.streamlit.app/)
+
+**GitHub Repository:** [View Source Code](https://github.com/shadyyayushh/Netflix-Movies-TV-Shows-Clustering)
+
+**Google Colab Notebook:** [Open Project Notebook](https://colab.research.google.com/drive/1yTqpSIrVB3rpv-MB7ldaHC7wkllRxHMr?usp=drive_link)
+
 ## Project Overview
 
 This project focuses on analysing the Netflix Movies and TV Shows catalogue using Exploratory Data Analysis (EDA), statistical hypothesis testing, feature engineering, text preprocessing, and unsupervised machine learning.
@@ -526,7 +534,7 @@ All trained clustering models and preprocessing objects are saved using Joblib.
 
 ### 3. Other Project Resources
 
-- [Open Complete Jupyter Notebook](Notebook/Netflix_Movies_TV_Shows_Clustering(1).ipynb)
+- [Open Complete Jupyter Notebook](Notebook/Netflix_Movies_TV_Shows_Clustering.ipynb)
 - [Explore All Visualizations](Visualizations/)
 - [View Dataset](Dataset/netflix_titles.csv)
 - [Open Google Colab Notebook](https://colab.research.google.com/drive/1yTqpSIrVB3rpv-MB7ldaHC7wkllRxHMr?usp=drive_link)
