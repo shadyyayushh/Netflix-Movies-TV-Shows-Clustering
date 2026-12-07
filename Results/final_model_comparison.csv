@@ -1,0 +1,4 @@
+Model,Silhouette Score,Davies-Bouldin Index,Calinski-Harabasz Score
+K-Means (K=5),0.289,1.1205,1987.6445
+"Agglomerative (Ward, K=5)",0.258839,1.14366,1793.270262
+DBSCAN (Optimized),0.726844,0.285746,273.225915

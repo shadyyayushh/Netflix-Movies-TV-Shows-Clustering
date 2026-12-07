@@ -1,0 +1,4 @@
+Metric,Initial K-Means (K=5),Optimized K-Means (K=2)
+Silhouette Score,0.289,0.4685
+Davies-Bouldin Index,1.1205,1.0315
+Calinski-Harabasz Score,1987.6445,1761.6364
